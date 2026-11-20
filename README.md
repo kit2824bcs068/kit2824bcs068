@@ -187,7 +187,7 @@ Benchmarked deep learning architectures for pepper leaf disease classification o
 <tr>
 <td width="50%" valign="top">
 
-**📄 [DocuChat — AI Powered PDF Assistant](https://github.com/kit2824bcs068)**
+**📄 [DocuChat — AI Powered PDF Assistant](https://github.com/kit2824bcs068/chat-with-pdf)**
 
 `Python` `Streamlit` `LangChain` `Google Gemini API` `PyPDF2`
 
