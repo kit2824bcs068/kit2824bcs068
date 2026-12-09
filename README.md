@@ -2,7 +2,7 @@
      1. HERO BANNER
 ============================================================ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jemeena%20J&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Computer%20Science%20Undergraduate%20%7C%20AI%2FML%2C%20Agentic%20AI%20and%20Full-Stack%20Enthusiast&descAlignY=62&descSize=16&v=5" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jemeena%20J&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Computer%20Science%20Undergraduate%20%7C%20AI%2FML%2C%20Agentic%20AI%20and%20Full-Stack%20Enthusiast&descAlignY=62&descSize=16&v=6" width="100%"/>
 </p>
 
 <!-- ============================================================
@@ -41,11 +41,12 @@ class Jemeena:
         ]
 
         self.stack = {
-            "languages" : ["Java", "Python", "C++", "C", "SQL"],
-            "web"       : ["HTML", "CSS", "JavaScript"],
-            "ml_ai"     : ["TensorFlow", "Keras", "Mediapipe", "Flask"],
-            "databases" : ["MySQL", "MongoDB"],
-            "tools"     : ["Git", "GitHub", "VS Code", "Eclipse"],
+            "languages" : ["Python", "Java", "C++", "C", "JavaScript"],
+            "ml_ai"     : ["PyTorch", "TensorFlow", "Keras", "scikit-learn",
+                           "LangChain", "RAG", "MediaPipe"],
+            "web"       : ["React", "Node.js", "Express", "FastAPI", "Flask"],
+            "databases" : ["PostgreSQL", "MySQL", "MongoDB", "SQL"],
+            "tools"     : ["Git", "GitHub", "VS Code", "Google Colab"],
         }
 
         self.currently_learning = [
@@ -55,8 +56,8 @@ class Jemeena:
         ]
 
         self.fun_fact = (
-            "I once trained a model on 87,000 images "
-            "just to translate sign language in real time 🤟"
+            "I trained a 1D CNN on 87K ECG heartbeats "
+            "to spot arrhythmias 🫀"
         )
 
     def motto(self) -> str:
@@ -78,36 +79,43 @@ print(me.motto())
 
 **Languages**
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 </p>
 
 **Frameworks & Libraries**
 <p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/VGG16-4B8BBE?style=flat-square" />
 </p>
 
 **Cloud & DevOps**
 <p>
   <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_Educate-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
 </p>
 
 **Databases**
 <p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
 </p>
@@ -117,7 +125,8 @@ print(me.motto())
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
 </p>
 
 ---
@@ -143,7 +152,7 @@ print(me.motto())
 ### 💼 Work Experience
 
 **Cybersecurity Intern** · Gateway Software Solutions — *Coimbatore, India (Remote)*
-`May 2025`
+`May 2026`
 
 - Designed and simulated enterprise network topologies using Cisco Packet Tracer, including router connection and configuration
 - Performed protocol analysis (TCP/IP, DNS, HTTP, ARP) using Wireshark to trace data flow and detect anomalous network activity
@@ -156,52 +165,28 @@ print(me.motto())
 ============================================================ -->
 ### 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**🫀 [ECG Arrhythmia Detection App — AI Heartbeat Classifier](https://github.com/kit2824bcs068)** · `Dec 2026`
 
-**🤟 [Real-Time ASL Sign Language Translator](https://github.com/kit2824bcs068/Real-Time-Sign-Language-Translator)**
+`Python` `PyTorch` `FastAPI` `PostgreSQL` `React`
 
-`Python` `Flask` `TensorFlow` `MediaPipe` `JavaScript` `HTML/CSS`
+- 🧠 Built a **1D CNN in PyTorch** to classify **5 heartbeat types** on MIT-BIH data (**87K beats**)
+- 📈 Raised **macro F1 from 0.48 to 0.65** using class-weighted loss on **83% imbalanced** data
+- 🚀 Deployed the model via **FastAPI** with **PostgreSQL** storage and a **React** dashboard
 
-A web app enabling speech-impaired users to communicate through hand signs via a deep neural network.
-
-- 🎯 Trained on **87,000** ASL alphabet images at **98.64%** accuracy
-- ✋ Real-time hand tracking with **MediaPipe Hands** + TFLite inference
-- 🗣️ Built a word/sentence composer with **Web Speech API** voice output
-
-</td>
-<td width="50%" valign="top">
-
-**🌿 [Pepper Leaf Disease Detection using Deep Learning & XAI](https://github.com/kit2824bcs068/pepper-leaf-disease-detection)**
+**🌿 [Pepper Leaf Disease Detection using Deep Learning & XAI](https://github.com/kit2824bcs068/pepper-leaf-disease-detection)** · `July 2026`
 
 `Python` `TensorFlow` `Keras` `VGG16` `Grad-CAM` `Google Colab`
 
-Benchmarked deep learning architectures for pepper leaf disease classification on the PlantVillage dataset.
+- 🏆 Compared **MobileNetV2**, **VGG16**, and **ResNet50** on the PlantVillage dataset — VGG16 won with **95%** accuracy and **0.97** precision
+- 🔬 Integrated **Grad-CAM (XAI)** to visually highlight disease-affected regions on leaf images
 
-- 🏆 Compared **MobileNetV2**, **VGG16**, and **ResNet50** — VGG16 won with **95%** accuracy, **0.97** precision
-- 🔬 Integrated **Grad-CAM (XAI)** to visually highlight disease-affected leaf regions
+**💸 [Expense Manager — Full Stack Web App](https://github.com/kit2824bcs068)** · `Dec 2026`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+`React` `Node.js` `Express` `PostgreSQL` `JWT`
 
-**📄 [DocuChat — AI Powered PDF Assistant](https://github.com/kit2824bcs068/chat-with-pdf)**
-
-`Python` `Streamlit` `LangChain` `Google Gemini API` `PyPDF2`
-
-An AI web app that lets users upload PDFs and get instant answers to natural-language questions.
-
-- 🤖 Integrated **Google Gemini 2.0 Flash** with **LangChain** implementing RAG architecture for intelligent document retrieval
-- 📚 Built PDF text extraction and chunking with **PyPDF2** and LangChain Text Splitters for accurate responses
-
-</td>
-<td width="50%" valign="top">
-
-</td>
-</tr>
-</table>
+- 🧱 Built a full-stack expense tracker with **React**, **Express** and **PostgreSQL**
+- 🔐 Secured users with **JWT** authentication, **bcrypt** hashing and per-user data access
+- 📊 Added date filters, SQL `GROUP BY` monthly totals and **Recharts** visualizations
 
 ---
 
@@ -211,21 +196,20 @@ An AI web app that lets users upload PDFs and get instant answers to natural-lan
 ### 🏁 Competitive Programming
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-Contest_Rating_1871-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
-  <img src="https://img.shields.io/badge/LeetCode-Top_5.59%25_Global-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/LeetCode-Max_Rating_1903-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/LeetCode-Top_4.59%25_Global-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
   <img src="https://img.shields.io/badge/LeetCode-Knight_🛡️-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/CodeChef-Rating_1400-5B4638?style=flat-square&logo=codechef&logoColor=white" />
-  <img src="https://img.shields.io/badge/CodeChef-900%2B_Problems_Solved-5B4638?style=flat-square&logo=codechef&logoColor=white" />
-  <img src="https://img.shields.io/badge/Codeforces-Rating_992-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodeChef-Max_Rating_1445-5B4638?style=flat-square&logo=codechef&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodeChef-1000%2B_Problems_Solved-5B4638?style=flat-square&logo=codechef&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodeChef-2★-5B4638?style=flat-square&logo=codechef&logoColor=white" />
 </p>
 
 | Platform | Max Rating | Solved | Rank / Level |
 |---|---|---|---|
-| [LeetCode](https://leetcode.com/u/Jemeena_J/) | 1871 | 160+ | Global Rank 47,959 · Top 5.59% · Knight (3 badges) |
-| [CodeChef](https://www.codechef.com/users/kit28csc068) | 1400 (DSA: 1676) | 900+ | 2★ · Div 4 · Global Rank 45,084 |
-| [Codeforces](https://codeforces.com/profile/Jemeena_J) | 992 | 20+ | Newbie |
+| [LeetCode](https://leetcode.com/u/Jemeena_J/) | 1903 | 180+ | Global Rank 47,959 · Top 4.59% · Knight · 4 badges |
+| [CodeChef](https://www.codechef.com/users/kit28csc068) | 1445 (DSA: 1693) | 1000+ | 2★ · Div 4 · Global Rank 45,084 |
 
 ---
 
@@ -235,20 +219,18 @@ An AI web app that lets users upload PDFs and get instant answers to natural-lan
 ### 🏆 Achievements & Certifications
 
 - 🥇 **Grand Finalist**, Techideathon 2026 — VIT Mauritius
-- 🎖️ Earned the LeetCode **Knight** badge with a contest rating of **1871** — top 25% site-wide among 35,000+ Knight-tier competitors
-- 💡 Actively participated in **10+ hackathons**, collaborating with cross-functional teams
-- 🧩 Solved **900+** problems on CodeChef across **50+** contests
-- 🌍 Ranked **Top 5%** globally on LeetCode and earned the **50 Days & 100 Days** streak badges for consistent daily problem-solving
+- 🎖️ Earned the LeetCode **Knight** badge — top 25% site-wide among 35,000+ Knight-tier competitive programmers
+- 💡 Actively participated in **10+ hackathons**, collaborating with cross-functional teams to develop innovative solutions
+- 🧩 Solved **1000+** problems on CodeChef across **50+** contests
+- 🌍 **Top 4%** globally on LeetCode, with the **50 Days & 100 Days** badges for consistent daily problem-solving
 
-**Certifications**
+**Certifications** *(click a badge to view the certificate)*
 <p>
-  <img src="https://img.shields.io/badge/CISCO-Data_Analytics_2026-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Cloud-Intro_to_Generative_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Infosys-Basics_of_Python-007CC3?style=flat-square" />
-  <img src="https://img.shields.io/badge/Coursera-Intro_to_HTML-0056D2?style=flat-square&logo=coursera&logoColor=white" />
-  <img src="https://img.shields.io/badge/CISCO-Network_Automation-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/CISCO-Python_Essentials_1_%26_2-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_Educate-Cloud_Computing_101-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+  <a href="https://drive.google.com/file/d/1U2VWgSOL980NKApXzWFY_67L22OcztyY/view?usp=sharing"><img src="https://img.shields.io/badge/Cisco-Data_Analytics_Essentials_2026-1BA0D7?style=flat-square&logo=cisco&logoColor=white" /></a>
+  <a href="https://drive.google.com/file/d/1icMieM9X-tqd249tTyItsv0tPQ69cYKD/view?usp=sharing"><img src="https://img.shields.io/badge/Coursera-Google_Sheets_for_Beginners_2025-0056D2?style=flat-square&logo=coursera&logoColor=white" /></a>
+  <a href="https://drive.google.com/file/d/1B-zhi24RIFxfHnZfzO6Jm8l0nuyqFnFn/view?usp=sharing"><img src="https://img.shields.io/badge/NPTEL-Fundamentals_of_GenAI_and_LLM_2026-D32F2F?style=flat-square" /></a>
+  <a href="https://drive.google.com/file/d/17PYOUpsPicqAHrFoN770v3qT-85iuil1/view?usp=sharing"><img src="https://img.shields.io/badge/Cisco-Python_Essentials_1_%26_2_2026-1BA0D7?style=flat-square&logo=cisco&logoColor=white" /></a>
+  <a href="https://drive.google.com/file/d/1LYVwd1Z7IM3XmPKTQFrHyD8fn3qGIP5o/view?usp=sharing"><img src="https://img.shields.io/badge/Coursera-Responsible_AI_2025-0056D2?style=flat-square&logo=coursera&logoColor=white" /></a>
 </p>
 
 ---
@@ -289,7 +271,6 @@ Coursework: Data Structures & Algorithms · Computer Architecture · Computer Ne
   <a href="mailto:jjemeenajjemeena@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/kit2824bcs068"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://leetcode.com/u/Jemeena_J/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-  <a href="https://codeforces.com/profile/Jemeena_J"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
   <a href="https://www.codechef.com/users/kit28csc068"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
 </p>
 
