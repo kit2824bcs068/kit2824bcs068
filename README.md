@@ -165,7 +165,7 @@ print(me.motto())
 ============================================================ -->
 ### 🚀 Featured Projects
 
-**🫀 [ECG Arrhythmia Detection App — AI Heartbeat Classifier](https://github.com/kit2824bcs068)** · `Dec 2026`
+**🫀 [ECG Arrhythmia Detection App — AI Heartbeat Classifier](https://github.com/kit2824bcs068/ecg-arrhythmia-app)** · `Dec 2026`
 
 `Python` `PyTorch` `FastAPI` `PostgreSQL` `React`
 
@@ -180,7 +180,7 @@ print(me.motto())
 - 🏆 Compared **MobileNetV2**, **VGG16**, and **ResNet50** on the PlantVillage dataset — VGG16 won with **95%** accuracy and **0.97** precision
 - 🔬 Integrated **Grad-CAM (XAI)** to visually highlight disease-affected regions on leaf images
 
-**💸 [Expense Manager — Full Stack Web App](https://github.com/kit2824bcs068)** · `Dec 2026`
+**💸 [Expense Manager — Full Stack Web App](https://github.com/kit2824bcs068/expense-manager)** · `Dec 2026`
 
 `React` `Node.js` `Express` `PostgreSQL` `JWT`
 
