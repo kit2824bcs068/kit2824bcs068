@@ -10,7 +10,7 @@
 ============================================================ -->
 <p align="center">
   <a href="#">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+There%2C+I+am+Jemeena+J;B.E.+Computer+Science+Engineering+Student;Exploring+AI%2FML%2C+Agentic+AI+%26+Full-Stack+Dev;Learning+DSA+%7C+Improving+Problem+Solving+Daily" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=800&lines=Hi+There%2C+I+am+Jemeena+J;B.E.+Computer+Science+Engineering+Student;Exploring+AI%2FML%2C+Agentic+AI+%26+Full-Stack;Learning+DSA+%7C+Solving+Problems+Daily" alt="Typing SVG" />
   </a>
 </p>
 
